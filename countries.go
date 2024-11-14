@@ -4894,6 +4894,414 @@ func (c CountryCode) Region() RegionCode { //nolint:gocyclo
 	return RegionUnknown
 }
 
+// Languages - return language codes for a country
+func (c CountryCode) Languages() []LanguageCode { //nolint:gocyclo
+	switch c {
+	case AUS:
+		return []LanguageCode{LanguageEN}
+	case AUT:
+		return []LanguageCode{LanguageDE}
+	case AZE:
+		return []LanguageCode{LanguageAZ}
+	case ALB:
+		return []LanguageCode{LanguageSQ}
+	case DZA:
+		return []LanguageCode{LanguageAR}
+	case ASM:
+		return []LanguageCode{LanguageEN, LanguageSM}
+	case AIA:
+		return []LanguageCode{LanguageEN}
+	case AGO:
+		return []LanguageCode{LanguagePT}
+	case AND:
+		return []LanguageCode{LanguageCA}
+	case ATA:
+		return []LanguageCode{LanguageEN, LanguageFR}
+	case ATG:
+		return []LanguageCode{LanguageEN}
+	case ARG:
+		return []LanguageCode{LanguageES}
+	case ARM:
+		return []LanguageCode{LanguageHY}
+	case ABW:
+		return []LanguageCode{LanguageNL, LanguagePA}
+	case AFG:
+		return []LanguageCode{LanguagePS, LanguageUZ, LanguageTK}
+	case BHS:
+		return []LanguageCode{LanguageEN}
+	case BGD:
+		return []LanguageCode{LanguageBN}
+	case BRB:
+		return []LanguageCode{LanguageEN}
+	case BHR:
+		return []LanguageCode{LanguageAR}
+	case BLR:
+		return []LanguageCode{LanguageBE, LanguageRU}
+	case BLZ:
+		return []LanguageCode{LanguageEN}
+	case BEL:
+		return []LanguageCode{LanguageNL, LanguageFR, LanguageDE}
+	case BEN:
+		return []LanguageCode{LanguageFR}
+	case BMU:
+		return []LanguageCode{LanguageEN}
+	case BGR:
+		return []LanguageCode{LanguageBG}
+	case BOL:
+		return []LanguageCode{LanguageES, LanguageAY, LanguageQU}
+	case BIH:
+		return []LanguageCode{LanguageBS, LanguageHR, LanguageSR}
+	case BWA:
+		return []LanguageCode{LanguageEN, LanguageTN}
+	case BRA:
+		return []LanguageCode{LanguagePT}
+	case BRN:
+		return []LanguageCode{LanguageMS}
+	case BFA:
+		return []LanguageCode{LanguageFR}
+	case BDI:
+		return []LanguageCode{LanguageFR, LanguageRN}
+	case CPV:
+		return []LanguageCode{LanguagePT}
+	case KHM:
+		return []LanguageCode{LanguageKM}
+	case CMR:
+		return []LanguageCode{LanguageEN, LanguageFR}
+	case CAN:
+		return []LanguageCode{LanguageEN, LanguageFR}
+	case CAF:
+		return []LanguageCode{LanguageFR, LanguageSG}
+	case TCD:
+		return []LanguageCode{LanguageFR, LanguageAR}
+	case CHL:
+		return []LanguageCode{LanguageES}
+	case CHN:
+		return []LanguageCode{LanguageZH}
+	case COL:
+		return []LanguageCode{LanguageES}
+	case COM:
+		return []LanguageCode{LanguageAR, LanguageFR, LanguageCO}
+	case COG:
+		return []LanguageCode{LanguageFR}
+	case CRI:
+		return []LanguageCode{LanguageES}
+	case HRV:
+		return []LanguageCode{LanguageHR}
+	case CUB:
+		return []LanguageCode{LanguageES}
+	case CYP:
+		return []LanguageCode{LanguageEL, LanguageTR}
+	case CZE:
+		return []LanguageCode{LanguageCS}
+	case DNK:
+		return []LanguageCode{LanguageDA}
+	case DJI:
+		return []LanguageCode{LanguageFR, LanguageAR}
+	case DMA:
+		return []LanguageCode{LanguageEN}
+	case DOM:
+		return []LanguageCode{LanguageES}
+	case ECU:
+		return []LanguageCode{LanguageES}
+	case EGY:
+		return []LanguageCode{LanguageAR}
+	case SLV:
+		return []LanguageCode{LanguageES}
+	case GNQ:
+		return []LanguageCode{LanguageES, LanguageFR, LanguagePT}
+	case ERI:
+		return []LanguageCode{LanguageTI, LanguageAR, LanguageEN}
+	case EST:
+		return []LanguageCode{LanguageET}
+	case SWZ:
+		return []LanguageCode{LanguageEN, LanguageSS}
+	case ETH:
+		return []LanguageCode{LanguageAM}
+	case FJI:
+		return []LanguageCode{LanguageEN, LanguageFJ, LanguageHI}
+	case FIN:
+		return []LanguageCode{LanguageFI, LanguageSV}
+	case FRA:
+		return []LanguageCode{LanguageFR}
+	case GAB:
+		return []LanguageCode{LanguageFR}
+	case GMB:
+		return []LanguageCode{LanguageEN}
+	case GEO:
+		return []LanguageCode{LanguageKA}
+	case DEU:
+		return []LanguageCode{LanguageDE}
+	case GHA:
+		return []LanguageCode{LanguageEN}
+	case GRC:
+		return []LanguageCode{LanguageEL}
+	case GRL:
+		return []LanguageCode{LanguageKL}
+	case GRD:
+		return []LanguageCode{LanguageEN}
+	case GTM:
+		return []LanguageCode{LanguageES}
+	case GIN:
+		return []LanguageCode{LanguageFR}
+	case GNB:
+		return []LanguageCode{LanguagePT}
+	case GUY:
+		return []LanguageCode{LanguageEN}
+	case HTI:
+		return []LanguageCode{LanguageFR, LanguageHT}
+	case HND:
+		return []LanguageCode{LanguageES}
+	case HUN:
+		return []LanguageCode{LanguageHU}
+	case ISL:
+		return []LanguageCode{LanguageIS}
+	case IND:
+		return []LanguageCode{LanguageHI, LanguageEN}
+	case IDN:
+		return []LanguageCode{LanguageID}
+	case IRN:
+		return []LanguageCode{LanguageFA}
+	case IRQ:
+		return []LanguageCode{LanguageAR, LanguageKU}
+	case IRL:
+		return []LanguageCode{LanguageEN, LanguageGA}
+	case ISR:
+		return []LanguageCode{LanguageHE, LanguageAR}
+	case ITA:
+		return []LanguageCode{LanguageIT}
+	case CIV:
+		return []LanguageCode{LanguageFR}
+	case JAM:
+		return []LanguageCode{LanguageEN}
+	case JPN:
+		return []LanguageCode{LanguageJA}
+	case JOR:
+		return []LanguageCode{LanguageAR}
+	case KAZ:
+		return []LanguageCode{LanguageKK, LanguageRU}
+	case KEN:
+		return []LanguageCode{LanguageEN, LanguageSW}
+	case KIR:
+		return []LanguageCode{LanguageEN}
+	case PRK:
+		return []LanguageCode{LanguageKO}
+	case KOR:
+		return []LanguageCode{LanguageKO}
+	case KWT:
+		return []LanguageCode{LanguageAR}
+	case KGZ:
+		return []LanguageCode{LanguageKY, LanguageRU}
+	case LAO:
+		return []LanguageCode{LanguageLO}
+	case LVA:
+		return []LanguageCode{LanguageLV}
+	case LBN:
+		return []LanguageCode{LanguageAR}
+	case LSO:
+		return []LanguageCode{LanguageEN, LanguageST}
+	case LBR:
+		return []LanguageCode{LanguageEN}
+	case LBY:
+		return []LanguageCode{LanguageAR}
+	case LIE:
+		return []LanguageCode{LanguageDE}
+	case LTU:
+		return []LanguageCode{LanguageLT}
+	case LUX:
+		return []LanguageCode{LanguageLU, LanguageFR, LanguageDE}
+	case MDG:
+		return []LanguageCode{LanguageFR, LanguageMG}
+	case MWI:
+		return []LanguageCode{LanguageEN, LanguageNY}
+	case MYS:
+		return []LanguageCode{LanguageMS}
+	case MDV:
+		return []LanguageCode{LanguageDV}
+	case MLI:
+		return []LanguageCode{LanguageFR}
+	case MLT:
+		return []LanguageCode{LanguageMT, LanguageEN}
+	case MHL:
+		return []LanguageCode{LanguageEN, LanguageMH}
+	case MRT:
+		return []LanguageCode{LanguageAR}
+	case MUS:
+		return []LanguageCode{LanguageEN}
+	case MEX:
+		return []LanguageCode{LanguageES}
+	case FSM:
+		return []LanguageCode{LanguageEN}
+	case MDA:
+		return []LanguageCode{LanguageRO}
+	case MCO:
+		return []LanguageCode{LanguageFR}
+	case MNG:
+		return []LanguageCode{LanguageMN}
+	case MNE:
+		return []LanguageCode{LanguageSR}
+	case MSR:
+		return []LanguageCode{LanguageEN}
+	case MAR:
+		return []LanguageCode{LanguageAR}
+	case MOZ:
+		return []LanguageCode{LanguagePT}
+	case MMR:
+		return []LanguageCode{LanguageMY}
+	case NAM:
+		return []LanguageCode{LanguageEN}
+	case NRU:
+		return []LanguageCode{LanguageEN, LanguageNA}
+	case NPL:
+		return []LanguageCode{LanguageNE}
+	case NLD:
+		return []LanguageCode{LanguageNL}
+	case NZL:
+		return []LanguageCode{LanguageEN, LanguageMI}
+	case NIC:
+		return []LanguageCode{LanguageES}
+	case NER:
+		return []LanguageCode{LanguageFR}
+	case NGA:
+		return []LanguageCode{LanguageEN}
+	case NIU:
+		return []LanguageCode{LanguageEN}
+	case MKD:
+		return []LanguageCode{LanguageMK}
+	case NOR:
+		return []LanguageCode{LanguageNO}
+	case OMN:
+		return []LanguageCode{LanguageAR}
+	case PAK:
+		return []LanguageCode{LanguageEN, LanguageUR}
+	case PLW:
+		return []LanguageCode{LanguageEN}
+	case PAN:
+		return []LanguageCode{LanguageES}
+	case PNG:
+		return []LanguageCode{LanguageEN, LanguageHO}
+	case PRY:
+		return []LanguageCode{LanguageES, LanguageGN}
+	case PER:
+		return []LanguageCode{LanguageES}
+	case PHL:
+		return []LanguageCode{LanguageEN, LanguageTL}
+	case POL:
+		return []LanguageCode{LanguagePL}
+	case PRT:
+		return []LanguageCode{LanguagePT}
+	case PRI:
+		return []LanguageCode{LanguageES, LanguageEN}
+	case QAT:
+		return []LanguageCode{LanguageAR}
+	case ROU:
+		return []LanguageCode{LanguageRO}
+	case RUS:
+		return []LanguageCode{LanguageRU}
+	case RWA:
+		return []LanguageCode{LanguageRW, LanguageFR, LanguageEN}
+	case KNA:
+		return []LanguageCode{LanguageEN}
+	case LCA:
+		return []LanguageCode{LanguageEN}
+	case VCT:
+		return []LanguageCode{LanguageEN}
+	case SMR:
+		return []LanguageCode{LanguageIT}
+	case SAU:
+		return []LanguageCode{LanguageAR}
+	case SEN:
+		return []LanguageCode{LanguageFR}
+	case SRB:
+		return []LanguageCode{LanguageSR}
+	case SYC:
+		return []LanguageCode{LanguageFR, LanguageEN, LanguageCR}
+	case SLE:
+		return []LanguageCode{LanguageEN}
+	case SGP:
+		return []LanguageCode{LanguageEN, LanguageMS, LanguageTA, LanguageZH}
+	case SVK:
+		return []LanguageCode{LanguageSK}
+	case SVN:
+		return []LanguageCode{LanguageSL}
+	case SLB:
+		return []LanguageCode{LanguageEN}
+	case SOM:
+		return []LanguageCode{LanguageSO, LanguageAR}
+	case ZAF:
+		return []LanguageCode{LanguageAF, LanguageEN, LanguageNR, LanguageST, LanguageTN, LanguageTS, LanguageVE, LanguageXH, LanguageZU}
+	case SSD:
+		return []LanguageCode{LanguageEN}
+	case ESP:
+		return []LanguageCode{LanguageES}
+	case LKA:
+		return []LanguageCode{LanguageSI, LanguageTA}
+	case SDN:
+		return []LanguageCode{LanguageAR, LanguageEN}
+	case SUR:
+		return []LanguageCode{LanguageNL}
+	case SWE:
+		return []LanguageCode{LanguageSV}
+	case CHE:
+		return []LanguageCode{LanguageDE, LanguageFR, LanguageIT, LanguageRM}
+	case SYR:
+		return []LanguageCode{LanguageAR}
+	case TWN:
+		return []LanguageCode{LanguageZH}
+	case TJK:
+		return []LanguageCode{LanguageTG, LanguageRU}
+	case TZA:
+		return []LanguageCode{LanguageSW, LanguageEN}
+	case THA:
+		return []LanguageCode{LanguageTH}
+	case TLS:
+		return []LanguageCode{LanguagePT, LanguageTE}
+	case TGO:
+		return []LanguageCode{LanguageFR}
+	case TON:
+		return []LanguageCode{LanguageTO, LanguageEN}
+	case TTO:
+		return []LanguageCode{LanguageEN}
+	case TUN:
+		return []LanguageCode{LanguageAR}
+	case TUR:
+		return []LanguageCode{LanguageTR}
+	case TKM:
+		return []LanguageCode{LanguageTK, LanguageRU}
+	case TUV:
+		return []LanguageCode{LanguageEN}
+	case UGA:
+		return []LanguageCode{LanguageEN}
+	case UKR:
+		return []LanguageCode{LanguageUK}
+	case ARE:
+		return []LanguageCode{LanguageAR}
+	case GBR:
+		return []LanguageCode{LanguageEN}
+	case USA:
+		return []LanguageCode{LanguageEN}
+	case URY:
+		return []LanguageCode{LanguageES}
+	case UZB:
+		return []LanguageCode{LanguageUZ}
+	case VUT:
+		return []LanguageCode{LanguageBI, LanguageEN, LanguageFR}
+	case VEN:
+		return []LanguageCode{LanguageES}
+	case VNM:
+		return []LanguageCode{LanguageVI}
+	case WSM:
+		return []LanguageCode{LanguageSM, LanguageEN}
+	case YEM:
+		return []LanguageCode{LanguageAR}
+	case ZMB:
+		return []LanguageCode{LanguageEN}
+	case ZWE:
+		return []LanguageCode{LanguageEN, LanguageSN, LanguageND}
+	default:
+		return []LanguageCode{}
+	}
+}
+
 // Capital - return a capital of country
 //
 //nolint:gocyclo
