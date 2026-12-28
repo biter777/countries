@@ -1564,7 +1564,7 @@ func (c CurrencyCode) Digits() int { //nolint:gocyclo
 	case CurrencyTJS:
 		return 2
 	case CurrencyTZS:
-		return 0
+		return 2
 	case CurrencyTHB:
 		return 2
 	case CurrencyTOP:

@@ -366,6 +366,9 @@ func TestCurrenciesDigits(t *testing.T) {
 			t.Errorf("Test CurrencyCode.Digits() err")
 		}
 	}
+	if got := CurrencyTZS.Digits(); got != 2 {
+		t.Errorf("CurrencyTZS.Digits() = %d, want 2", got)
+	}
 	digits := CurrencyNone.Digits()
 	if digits != 0 {
 		t.Errorf("Test CurrencyCode.Digits() err")
